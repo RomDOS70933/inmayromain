@@ -20,7 +20,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: var(--header-h); }
 body {
   margin: 0; background: var(--paper); color: var(--ink);
-  font: clamp(1.3rem, 1.1rem + 0.6vw, 1.5rem) / 1.55 var(--font-text);
+  font: clamp(1.3rem, 1.1rem + 0.6vw, 1.5rem) / 1.55 var(--serif);
 }
 h1, h2, h3 { font-family: var(--sans); line-height: 1.15; margin: 0 0 .5em; font-weight: 600; }
 h2 { font-size: clamp(2rem, 6vw, 3rem); color: var(--red); text-align: center; }
