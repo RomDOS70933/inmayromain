@@ -1,14 +1,12 @@
 ---
 import { getT, type Lang } from '../i18n';
 import { site } from '../config';
-import Flower from './Flower.astro';
 const { lang } = Astro.props as { lang: Lang };
 const t = getT(lang).rsvp;
 const url = site.rsvp[lang];
 ---
 <section class="section" id="rsvp">
   <div class="wrap center">
-    <Flower class="flower-sep" size={64} color="#c8321f" center="#f7b733" />
     <h2>{t.title}</h2>
     <p>{t.text}</p>
     {url ? (

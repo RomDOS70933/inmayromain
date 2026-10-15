@@ -1,14 +1,12 @@
 ---
 import { getT, type Lang } from '../i18n';
 import { site } from '../config';
-import Flower from './Flower.astro';
 const { lang } = Astro.props as { lang: Lang };
 const t = getT(lang).venue;
 const v = site.venue;
 ---
 <section class="section" id="venue">
   <div class="wrap wide">
-    <Flower class="flower-sep" size={56} />
     <h2>{t.title}</h2>
     <p class="center"><strong>{v.name}</strong><br />{v.address}</p>
     <p class="center"><a class="btn" href={v.mapsUrl} target="_blank" rel="noopener">{t.map}</a></p>

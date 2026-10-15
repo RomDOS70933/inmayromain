@@ -30,4 +30,4 @@ npm run build    # génère /dist
 ## Bon à savoir
 - Le site est en `noindex` (meta + `robots.txt`) : il n'apparaît pas dans Google.
 - Photos : pensez à les compresser (WebP/JPG, < 300 Ko chacune).
-- Les fleurs sont des SVG (`src/components/Flower.astro`) : changez couleur et taille via les props.
+

@@ -1,13 +1,11 @@
 ---
 import { getT, type Lang } from '../i18n';
 import { site } from '../config';
-import Flower from './Flower.astro';
 const { lang } = Astro.props as { lang: Lang };
 const t = getT(lang).program;
 ---
 <section class="section" id="program">
   <div class="wrap">
-    <Flower class="flower-sep" size={56} color="#6b3fa0" center="#f7b733" />
     <h2>{t.title}</h2>
     <ol class="timeline">
       {site.timeline.map((s) => (

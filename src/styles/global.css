@@ -25,7 +25,6 @@ a { color: var(--violet); }
 .section:nth-of-type(even) { background: var(--paper-2); }
 .wrap { max-width: 44rem; margin-inline: auto; }
 .wrap.wide { max-width: 64rem; }
-.flower-sep { display: block; margin: 0 auto 1rem; }
 
 .btn { display: inline-block; padding: .8rem 1.5rem; border-radius: 999px; background: var(--red); color: #fff; text-decoration: none; font-weight: 600; border: 2px solid var(--red); }
 .btn:hover { background: var(--orange); border-color: var(--orange); }

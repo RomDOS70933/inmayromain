@@ -1,13 +1,11 @@
 ---
 import { getT, type Lang } from '../i18n';
 import { site } from '../config';
-import Flower from './Flower.astro';
 const { lang } = Astro.props as { lang: Lang };
 const t = getT(lang).info;
 ---
 <section class="section" id="info">
   <div class="wrap">
-    <Flower class="flower-sep" size={56} color="#6b3fa0" center="#f28c28" />
     <h2>{t.title}</h2>
 
     <div class="grid cols-3">
