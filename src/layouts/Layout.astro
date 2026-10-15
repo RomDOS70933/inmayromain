@@ -1,0 +1,25 @@
+---
+import '../styles/global.css';
+import type { Lang } from '../i18n';
+interface Props { title: string; description: string; lang: Lang }
+const { title, description, lang } = Astro.props;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL}favicon.svg`} />
+  </head>
+  <body>
+    <slot />
+    <a href="#top" class="to-top" aria-label="Top">↑</a>
+    <script>
+      const btn = document.querySelector('.to-top');
+      addEventListener('scroll', () => btn?.classList.toggle('show', scrollY > 600), { passive: true });
+    </script>
+  </body>
+</html>

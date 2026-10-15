@@ -1,0 +1,23 @@
+---
+import { getT, type Lang } from '../i18n';
+import { site } from '../config';
+import Flower from './Flower.astro';
+const { lang } = Astro.props as { lang: Lang };
+const t = getT(lang).lodging;
+---
+<section class="section" id="lodging">
+  <div class="wrap wide">
+    <Flower class="flower-sep" size={56} color="#f7b733" center="#c8321f" />
+    <h2>{t.title}</h2>
+    <p class="center">{t.intro}</p>
+    <div class="grid cols-3">
+      {site.lodging.map((l) => (
+        <div class="card">
+          <h3>{l.name}</h3>
+          <p>{l.distance} · {l.price}</p>
+          <p><a href={l.url} target="_blank" rel="noopener">{t.see}</a></p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

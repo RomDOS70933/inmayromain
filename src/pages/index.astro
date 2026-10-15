@@ -1,0 +1,18 @@
+---
+// Redirection selon la langue du navigateur (fr par défaut)
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`1;url=${base}/fr/`} />
+    <title>…</title>
+    <script is:inline define:vars={{ base }}>
+      const l = (navigator.language || 'fr').slice(0, 2);
+      location.replace(`${base}/${['fr', 'es', 'en'].includes(l) ? l : 'fr'}/`);
+    </script>
+  </head>
+  <body><p><a href={`${base}/fr/`}>Français</a> · <a href={`${base}/es/`}>Español</a> · <a href={`${base}/en/`}>English</a></p></body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "meta": { "title": "Our wedding", "description": "Everything you need to know about our wedding in Spain." },
+  "nav": { "story": "Story", "program": "Schedule", "venue": "Venue", "lodging": "Stay", "info": "Info", "rsvp": "RSVP", "menu": "Menu" },
+  "hero": { "tagline": "We're getting married, and we want you there for the party.", "rsvp": "Confirm my attendance", "program": "See the schedule", "days": "days", "hours": "hours", "min": "minutes", "today": "It's today!" },
+  "story": {
+    "title": "Our story",
+    "text": "Tell here in 3 to 5 sentences how it all began: where you met, what made you laugh, why Spain.",
+    "captions": ["When we met", "First trip", "The proposal", "Today"]
+  },
+  "program": { "title": "Schedule", "tz": "All times are Spanish time. The UK is one hour behind.", "items": { "welcome": "Welcome", "ceremony": "Ceremony", "cocktail": "Cocktail", "lunch": "Lunch", "party": "Party" } },
+  "venue": {
+    "title": "Venue & getting there", "map": "Open in Google Maps",
+    "how": [
+      { "title": "From France", "text": "Nearest airport: to be completed. By car: to be completed." },
+      { "title": "From the UK", "text": "Direct flights to: to be completed. We recommend renting a car." },
+      { "title": "Carpooling & shuttle", "text": "Meeting point and shuttle times: to be completed. Coordinate in our WhatsApp group." }
+    ]
+  },
+  "lodging": { "title": "Where to stay", "intro": "Book early: it's high season and the venue is a bit remote.", "see": "View" },
+  "info": {
+    "title": "Practical info",
+    "dress": { "title": "Dress code", "text": "No rules, but we'd love to see you in colour: red, orange, yellow, purple." },
+    "weather": { "title": "Weather", "text": "Hot and sunny. Bring sunscreen, comfortable shoes and mosquito repellent." },
+    "kids": { "title": "Kids & diets", "text": "To be completed (kids welcome or not, tell us about diets in the RSVP)." },
+    "faq": [
+      { "q": "Can we dance in sandals?", "a": "Yes." },
+      { "q": "What time is dinner?", "a": "Late, this is Spain. Have a snack beforehand." },
+      { "q": "What languages are spoken?", "a": "French, Spanish and English. Everyone will be welcomed in their own language." }
+    ],
+    "lang": { "title": "Do you speak Spanish? And French?", "intro": "Don't worry: with « Gracias », « Merci » and « Cheers » you can survive.", "cols": ["Français", "Español", "English"] }
+  },
+  "rsvp": { "title": "RSVP", "text": "Please reply before 1 March 2027.", "button": "Open the form", "soon": "The form is coming soon." },
+  "gifts": { "title": "Gifts", "text": "Your presence is the best gift. If you still wish to contribute to our honeymoon:", "button": "Contribute" },
+  "contact": { "title": "Any questions?", "intro": "Message our witnesses on WhatsApp." },
+  "footer": "Made with ❤️ for our loved ones"
+}

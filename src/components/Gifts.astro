@@ -1,0 +1,13 @@
+---
+import { getT, type Lang } from '../i18n';
+import { site } from '../config';
+const { lang } = Astro.props as { lang: Lang };
+const t = getT(lang).gifts;
+---
+<section class="section" id="gifts">
+  <div class="wrap center">
+    <h2>{t.title}</h2>
+    <p>{t.text}</p>
+    {site.giftUrl && <a class="btn" href={site.giftUrl} target="_blank" rel="noopener">{t.button}</a>}
+  </div>
+</section>

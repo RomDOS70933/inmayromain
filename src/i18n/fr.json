@@ -1,0 +1,36 @@
+{
+  "meta": { "title": "Notre mariage", "description": "Toutes les infos pour notre mariage en Espagne." },
+  "nav": { "story": "Histoire", "program": "Programme", "venue": "Lieu", "lodging": "Hébergement", "info": "Infos", "rsvp": "RSVP", "menu": "Menu" },
+  "hero": { "tagline": "On se marie, et on veut que vous soyez là pour la fête.", "rsvp": "Confirmer ma présence", "program": "Voir le programme", "days": "jours", "hours": "heures", "min": "minutes", "today": "C'est aujourd'hui !" },
+  "story": {
+    "title": "Notre histoire",
+    "text": "Racontez ici en 3 à 5 phrases comment tout a commencé : où vous vous êtes rencontrés, ce qui vous a fait rire, pourquoi l'Espagne.",
+    "captions": ["Notre rencontre", "Premier voyage", "La demande", "Aujourd'hui"]
+  },
+  "program": { "title": "Programme", "tz": "", "items": { "welcome": "Accueil", "ceremony": "Cérémonie", "cocktail": "Cocktail", "lunch": "Repas", "party": "Soirée" } },
+  "venue": {
+    "title": "Lieu & accès", "map": "Ouvrir dans Google Maps",
+    "how": [
+      { "title": "Depuis la France", "text": "Aéroport le plus proche : à compléter. En voiture : à compléter." },
+      { "title": "Depuis le Royaume-Uni", "text": "Vols directs vers : à compléter. Location de voiture conseillée." },
+      { "title": "Covoiturage & navettes", "text": "Point de rendez-vous et horaires de la navette : à compléter. Coordonnez-vous dans notre groupe WhatsApp." }
+    ]
+  },
+  "lodging": { "title": "Hébergement", "intro": "Réservez tôt : c'est la saison, et le lieu est un peu isolé.", "see": "Voir" },
+  "info": {
+    "title": "Infos pratiques",
+    "dress": { "title": "Dress code", "text": "Pas d'obligation, mais n'hésitez pas à nous suivre en couleur : rouge, orange, jaune, violet." },
+    "weather": { "title": "Météo", "text": "Il fera chaud et lumineux. Pensez à la crème solaire, aux chaussures confortables et à l'anti-moustique." },
+    "kids": { "title": "Enfants & régimes", "text": "À compléter (enfants bienvenus ou non, régimes à signaler dans le RSVP)." },
+    "faq": [
+      { "q": "Peut-on danser en sandales ?", "a": "Oui." },
+      { "q": "À quelle heure dîne-t-on ?", "a": "Tard, c'est l'Espagne. Prenez un petit encas avant." },
+      { "q": "Que parle-t-on ?", "a": "Français, espagnol et anglais. Chacun sera accueilli dans sa langue." }
+    ],
+    "lang": { "title": "Parlez-vous espagnol ? Et français ?", "intro": "Don't worry: with « Gracias », « Merci » and « Cheers » you can survive.", "cols": ["Français", "Español", "English"] }
+  },
+  "rsvp": { "title": "RSVP", "text": "Merci de répondre avant le 1er mars 2027.", "button": "Ouvrir le formulaire", "soon": "Le formulaire arrive bientôt." },
+  "gifts": { "title": "Cadeaux", "text": "Votre présence est le plus beau des cadeaux. Si vous souhaitez tout de même participer à notre voyage de noces :", "button": "Participer à la cagnotte" },
+  "contact": { "title": "Une question ?", "intro": "Écrivez à nos témoins sur WhatsApp." },
+  "footer": "Fait avec ❤️ pour nos proches"
+}

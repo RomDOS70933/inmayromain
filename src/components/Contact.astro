@@ -1,0 +1,21 @@
+---
+import { getT, type Lang } from '../i18n';
+import { site } from '../config';
+const { lang } = Astro.props as { lang: Lang };
+const t = getT(lang).contact;
+---
+<section class="section" id="contact">
+  <div class="wrap center">
+    <h2>{t.title}</h2>
+    <p>{t.intro}</p>
+    <div class="grid cols-3" style="justify-content:center">
+      {site.contacts.map((c) => (
+        <div class="card">
+          <h3>{c.name}</h3>
+          <p>{c.langs}</p>
+          <p><a href={`https://wa.me/${c.whatsapp.replace(/\D/g, '')}`} target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

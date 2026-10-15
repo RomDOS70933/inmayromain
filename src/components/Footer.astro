@@ -1,0 +1,5 @@
+---
+import { getT, type Lang } from '../i18n';
+const { lang } = Astro.props as { lang: Lang };
+---
+<footer class="footer"><p>{getT(lang).footer}</p></footer>

@@ -1,0 +1,36 @@
+{
+  "meta": { "title": "Nuestra boda", "description": "Toda la información de nuestra boda en España." },
+  "nav": { "story": "Historia", "program": "Programa", "venue": "Lugar", "lodging": "Alojamiento", "info": "Info", "rsvp": "RSVP", "menu": "Menú" },
+  "hero": { "tagline": "Nos casamos y queremos que estéis con nosotros en la fiesta.", "rsvp": "Confirmar asistencia", "program": "Ver el programa", "days": "días", "hours": "horas", "min": "minutos", "today": "¡Es hoy!" },
+  "story": {
+    "title": "Nuestra historia",
+    "text": "Contad aquí en 3 a 5 frases cómo empezó todo: dónde os conocisteis, qué os hizo reír, por qué España.",
+    "captions": ["Cuando nos conocimos", "Primer viaje", "La pedida", "Hoy"]
+  },
+  "program": { "title": "Programa", "tz": "", "items": { "welcome": "Bienvenida", "ceremony": "Ceremonia", "cocktail": "Cóctel", "lunch": "Comida", "party": "Fiesta" } },
+  "venue": {
+    "title": "Lugar y cómo llegar", "map": "Abrir en Google Maps",
+    "how": [
+      { "title": "Desde Francia", "text": "Aeropuerto más cercano: por completar. En coche: por completar." },
+      { "title": "Desde el Reino Unido", "text": "Vuelos directos a: por completar. Recomendamos alquilar coche." },
+      { "title": "Coche compartido y autobús", "text": "Punto de encuentro y horarios del autobús: por completar. Coordinaos en nuestro grupo de WhatsApp." }
+    ]
+  },
+  "lodging": { "title": "Alojamiento", "intro": "Reservad con tiempo: es temporada alta y el lugar está algo apartado.", "see": "Ver" },
+  "info": {
+    "title": "Información práctica",
+    "dress": { "title": "Dress code", "text": "Sin obligación, pero nos encantará veros en color: rojo, naranja, amarillo, violeta." },
+    "weather": { "title": "Tiempo", "text": "Hará calor y mucho sol. Crema solar, calzado cómodo y repelente de mosquitos." },
+    "kids": { "title": "Niños y alergias", "text": "Por completar (niños bienvenidos o no, indicad alergias en el RSVP)." },
+    "faq": [
+      { "q": "¿Se puede bailar en sandalias?", "a": "Sí." },
+      { "q": "¿A qué hora se cena?", "a": "Tarde, como buena boda española. Picad algo antes." },
+      { "q": "¿Qué idiomas se hablan?", "a": "Francés, español e inglés. Todos seréis recibidos en vuestro idioma." }
+    ],
+    "lang": { "title": "¿Hablas francés? ¿Y español?", "intro": "Don't worry: con « Gracias », « Merci » y « Cheers » se sobrevive.", "cols": ["Français", "Español", "English"] }
+  },
+  "rsvp": { "title": "RSVP", "text": "Por favor, responded antes del 1 de marzo de 2027.", "button": "Abrir el formulario", "soon": "El formulario llegará pronto." },
+  "gifts": { "title": "Regalos", "text": "Vuestra presencia es el mejor regalo. Si aun así queréis contribuir a nuestro viaje de bodas:", "button": "Contribuir" },
+  "contact": { "title": "¿Alguna pregunta?", "intro": "Escribid a nuestros testigos por WhatsApp." },
+  "footer": "Hecho con ❤️ para los nuestros"
+}

@@ -1,0 +1,26 @@
+---
+import { getT, languages, type Lang } from '../i18n';
+const { lang } = Astro.props as { lang: Lang };
+const t = getT(lang).nav;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const links = ['story', 'program', 'venue', 'lodging', 'info'] as const;
+---
+<header class="header">
+  <a href="#top"><strong>♥</strong></a>
+  <nav id="nav" aria-label="Menu">
+    {links.map((k) => <a href={`#${k}`}>{t[k]}</a>)}
+    <a href="#rsvp" class="cta">{t.rsvp}</a>
+  </nav>
+  <div class="right">
+    <div class="langs">
+      {languages.map((l) => <a href={`${base}/${l}/`} aria-current={l === lang} hreflang={l}>{l.toUpperCase()}</a>)}
+    </div>
+    <button class="burger" aria-label={t.menu} aria-controls="nav" aria-expanded="false">☰</button>
+  </div>
+</header>
+<script>
+  const b = document.querySelector('.burger');
+  const n = document.getElementById('nav');
+  b?.addEventListener('click', () => b.setAttribute('aria-expanded', String(n?.classList.toggle('open'))));
+  n?.addEventListener('click', (e) => { if ((e.target as HTMLElement).tagName === 'A') { n.classList.remove('open'); b?.setAttribute('aria-expanded', 'false'); } });
+</script>

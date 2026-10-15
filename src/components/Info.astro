@@ -1,0 +1,37 @@
+---
+import { getT, type Lang } from '../i18n';
+import { site } from '../config';
+import Flower from './Flower.astro';
+const { lang } = Astro.props as { lang: Lang };
+const t = getT(lang).info;
+---
+<section class="section" id="info">
+  <div class="wrap">
+    <Flower class="flower-sep" size={56} color="#6b3fa0" center="#f28c28" />
+    <h2>{t.title}</h2>
+
+    <div class="grid cols-3">
+      <div class="card">
+        <h3>{t.dress.title}</h3><p>{t.dress.text}</p>
+        <div class="palette"><i style="background:#c8321f"></i><i style="background:#f28c28"></i><i style="background:#f7b733"></i><i style="background:#6b3fa0"></i></div>
+      </div>
+      <div class="card"><h3>{t.weather.title}</h3><p>{t.weather.text}</p></div>
+      <div class="card"><h3>{t.kids.title}</h3><p>{t.kids.text}</p></div>
+    </div>
+
+    <dl class="faq">
+      {t.faq.map((f) => <><dt>{f.q}</dt><dd>{f.a}</dd></>)}
+    </dl>
+
+    <details>
+      <summary>{t.lang.title}</summary>
+      <p>{t.lang.intro}</p>
+      <table>
+        <thead><tr>{t.lang.cols.map((c) => <th>{c}</th>)}</tr></thead>
+        <tbody>
+          {site.phrases.map((p) => <tr><td>{p.fr}</td><td>{p.es}</td><td>{p.en}</td></tr>)}
+        </tbody>
+      </table>
+    </details>
+  </div>
+</section>

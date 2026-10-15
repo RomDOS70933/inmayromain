@@ -1,0 +1,45 @@
+---
+import { getT, type Lang } from '../i18n';
+import { site } from '../config';
+import Flower from './Flower.astro';
+const { lang } = Astro.props as { lang: Lang };
+const t = getT(lang).hero;
+const base = import.meta.env.BASE_URL;
+---
+<section class="hero" id="top">
+  <Flower class="deco a" size={190} />
+  <Flower class="deco b" size={240} color="#6b3fa0" center="#f28c28" />
+  <Flower class="deco c" size={130} color="#f28c28" center="#c8321f" />
+  <div style="position:relative">
+    <img class="photo" src={`${base}photos/hero.jpg`} alt={site.names.join(' & ')} onerror="this.style.visibility='hidden'" />
+    <h1>{site.names[0]} <span class="amp">&</span> {site.names[1]}</h1>
+    <p class="meta">{site.dateLabel[lang]}</p>
+    <p class="meta">{site.venue.name} · {site.venue.city}</p>
+    <p class="tagline">{t.tagline}</p>
+    <div class="countdown" id="countdown" data-date={site.date} data-today={t.today} aria-live="off">
+      <div><b data-k="d">–</b><span>{t.days}</span></div>
+      <div><b data-k="h">–</b><span>{t.hours}</span></div>
+      <div><b data-k="m">–</b><span>{t.min}</span></div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="#rsvp">{t.rsvp}</a>
+      <a class="btn ghost" href="#program">{t.program}</a>
+    </div>
+  </div>
+</section>
+<script>
+  const el = document.getElementById('countdown');
+  if (el) {
+    const target = new Date(el.dataset.date!).getTime();
+    const set = (k: string, v: number) => (el.querySelector(`[data-k=${k}]`)!.textContent = String(v));
+    const tick = () => {
+      const diff = target - Date.now();
+      if (diff <= 0) { el.textContent = el.dataset.today!; return; }
+      set('d', Math.floor(diff / 864e5));
+      set('h', Math.floor((diff % 864e5) / 36e5));
+      set('m', Math.floor((diff % 36e5) / 6e4));
+    };
+    tick();
+    setInterval(tick, 30000);
+  }
+</script>
