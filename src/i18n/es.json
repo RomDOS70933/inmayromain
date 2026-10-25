@@ -9,12 +9,7 @@
   },
   "program": { "title": "Programa", "tz": "", "items": { "welcome": "Bienvenida", "ceremony": "Ceremonia", "cocktail": "Cóctel", "lunch": "Comida", "party": "Fiesta" } },
   "venue": {
-    "title": "Lugar y cómo llegar", "map": "Abrir en Google Maps",
-    "how": [
-      { "title": "Desde Francia", "text": "Aeropuerto más cercano: por completar. En coche: por completar." },
-      { "title": "Desde el Reino Unido", "text": "Vuelos directos a: por completar. Recomendamos alquilar coche." },
-      { "title": "Coche compartido y autobús", "text": "Punto de encuentro y horarios del autobús: por completar. Coordinaos en nuestro grupo de WhatsApp." }
-    ]
+    "title": "Lugar y cómo llegar", "map": "Abrir en Google Maps"
   },
   "lodging": { "title": "Alojamiento", "intro": "Reservad con tiempo: es temporada alta y el lugar está algo apartado.", "see": "Ver" },
   "info": {

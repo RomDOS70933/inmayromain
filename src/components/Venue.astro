@@ -11,8 +11,5 @@ const v = site.venue;
     <p class="center"><strong>{v.name}</strong><br />{v.address}</p>
     <p class="center"><a class="btn" href={v.mapsUrl} target="_blank" rel="noopener">{t.map}</a></p>
     {v.mapEmbed && <iframe class="map" src={v.mapEmbed} title={v.name} loading="lazy"></iframe>}
-    <div class="grid cols-3">
-      {t.how.map((h) => <div class="card"><h3>{h.title}</h3><p>{h.text}</p></div>)}
-    </div>
   </div>
 </section>

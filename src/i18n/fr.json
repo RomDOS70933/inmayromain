@@ -9,12 +9,7 @@
   },
   "program": { "title": "Programme", "tz": "", "items": { "welcome": "Accueil", "ceremony": "Cérémonie", "cocktail": "Cocktail", "lunch": "Repas", "party": "Soirée" } },
   "venue": {
-    "title": "Lieu & accès", "map": "Ouvrir dans Google Maps",
-    "how": [
-      { "title": "Depuis la France", "text": "Aéroport le plus proche : à compléter. En voiture : à compléter." },
-      { "title": "Depuis le Royaume-Uni", "text": "Vols directs vers : à compléter. Location de voiture conseillée." },
-      { "title": "Covoiturage & navettes", "text": "Point de rendez-vous et horaires de la navette : à compléter. Coordonnez-vous dans notre groupe WhatsApp." }
-    ]
+    "title": "Lieu & accès", "map": "Ouvrir dans Google Maps"
   },
   "lodging": { "title": "Hébergement", "intro": "Réservez tôt : c'est la saison, et le lieu est un peu isolé.", "see": "Voir" },
   "info": {

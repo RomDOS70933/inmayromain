@@ -9,12 +9,7 @@
   },
   "program": { "title": "Schedule", "tz": "All times are Spanish time. The UK is one hour behind.", "items": { "welcome": "Welcome", "ceremony": "Ceremony", "cocktail": "Cocktail", "lunch": "Lunch", "party": "Party" } },
   "venue": {
-    "title": "Venue & getting there", "map": "Open in Google Maps",
-    "how": [
-      { "title": "From France", "text": "Nearest airport: to be completed. By car: to be completed." },
-      { "title": "From the UK", "text": "Direct flights to: to be completed. We recommend renting a car." },
-      { "title": "Carpooling & shuttle", "text": "Meeting point and shuttle times: to be completed. Coordinate in our WhatsApp group." }
-    ]
+    "title": "Venue & getting there", "map": "Open in Google Maps"
   },
   "lodging": { "title": "Where to stay", "intro": "Book early: it's high season and the venue is a bit remote.", "see": "View" },
   "info": {
