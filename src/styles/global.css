@@ -5,13 +5,13 @@
 
 
 :root {
-  --ink: #2a1230;      /* aubergine profond */
+  --ink: #c8321f;      /* aubergine profond */
   --paper: #fff6e6;    /* papier chaud */
   --paper-2: #ffe9c7;
   --red: #c8321f;
   --orange: #f28c28;
   --saffron: #f7b733;
-  --violet: #6b3fa0;
+  --violet: #2b692b;
   --sans: 'Poppins', system-ui, sans-serif;
   --serif: 'Crimson Text', Georgia, serif;
   --header-h: 3.5rem;
