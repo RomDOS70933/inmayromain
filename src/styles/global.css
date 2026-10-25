@@ -133,11 +133,58 @@ a { color: var(--violet); }
 #story { background: var(--paper); }
 
 /* Timeline */
-.timeline { list-style: none; padding: 0; margin: 2rem auto 0; max-width: 28rem; border-left: 3px solid var(--orange); }
-.timeline li { position: relative; display: flex; align-items: baseline; gap: 1rem; padding: .9rem 0 .9rem 1.75rem; }
-.timeline li::before { content: ''; position: absolute; left: -.6rem; top: 1.35rem; width: .9rem; height: .9rem; border-radius: 50%; background: var(--red); border: 3px solid var(--paper-2); }
-.timeline time { font-family: var(--sans); font-size: 1.5rem; font-weight: 700; color: var(--violet); min-width: 4.5rem; }
-.timeline .label { font-size: 1.15rem; }
+.timeline {
+  --tw: 5rem;      /* width of the hour column */
+  --gap: 2.5rem;   /* space between the hour and the event, the line sits in the middle */
+  list-style: none;
+  padding: 0;
+  margin: 2rem auto 0;
+  max-width: 28rem;
+  position: relative;
+}
+
+/* The vertical line, centered in the gap */
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0;
+  left: calc(var(--tw) + var(--gap) / 2);
+  width: 3px;
+  transform: translateX(-50%);
+  background: var(--orange);
+}
+
+.timeline li {
+  display: grid;
+  grid-template-columns: var(--tw) 1fr;
+  column-gap: var(--gap);
+  align-items: center;
+  position: relative;
+  padding: .9rem 0;
+}
+
+/* The dot, centered on the line */
+.timeline li::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: calc(var(--tw) + var(--gap) / 2);
+  width: .9rem; height: .9rem;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--red);
+  border: 3px solid var(--paper);   /* same color as the section background */
+}
+
+.timeline time {
+  text-align: right;
+  font-family: var(--font-title);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--violet);
+}
+
+.timeline .label { font-size: 1.15em; }
 .note { text-align: center; font-size: .9em; opacity: .8; margin-top: 1.5rem; }
 
 /* Cards / grids */
