@@ -1,5 +1,5 @@
 {
-  "meta": { "title": "Notre mariage", "description": "Toutes les infos pour notre mariage en Espagne." },
+  "meta": { "title": "Inma et Romain", "description": "Toutes les infos pour notre mariage en Espagne." },
   "nav": { "story": "Histoire", "program": "Programme", "venue": "Lieu", "lodging": "Hébergement", "info": "Infos", "rsvp": "RSVP", "menu": "Menu" },
   "hero": { "tagline": "On se marie, et on veut que vous soyez là pour la fête.", "rsvp": "Confirmer ma présence", "program": "Voir le programme", "days": "jours", "hours": "heures", "min": "minutes", "today": "C'est aujourd'hui !" },
   "story": {

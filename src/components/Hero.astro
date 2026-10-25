@@ -3,12 +3,10 @@ import { getT, type Lang } from '../i18n';
 import { site } from '../config';
 const { lang } = Astro.props as { lang: Lang };
 const t = getT(lang).hero;
-const base = import.meta.env.BASE_URL;
 ---
 <section class="hero" id="top">
 
   <div style="position:relative">
-    <img class="photo" src={`${base}photos/hero.jpg`} alt={site.names.join(' & ')} onerror="this.style.visibility='hidden'" />
     <h1>{site.names[0]} <span class="amp">&</span> {site.names[1]}</h1>
     <p class="meta">{site.dateLabel[lang]}</p>
     <p class="meta">{site.venue.name} · {site.venue.city}</p>

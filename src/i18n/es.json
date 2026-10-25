@@ -1,11 +1,11 @@
 {
-  "meta": { "title": "Nuestra boda", "description": "Toda la información de nuestra boda en España." },
+  "meta": { "title": "Inma y Romain", "description": "Toda la información de nuestra boda en España." },
   "nav": { "story": "Historia", "program": "Programa", "venue": "Lugar", "lodging": "Alojamiento", "info": "Info", "rsvp": "RSVP", "menu": "Menú" },
   "hero": { "tagline": "Nos casamos y queremos que estéis con nosotros en la fiesta.", "rsvp": "Confirmar asistencia", "program": "Ver el programa", "days": "días", "hours": "horas", "min": "minutos", "today": "¡Es hoy!" },
   "story": {
     "title": "Nuestra historia",
-    "text": "Contad aquí en 3 a 5 frases cómo empezó todo: dónde os conocisteis, qué os hizo reír, por qué España.",
-    "captions": ["Cuando nos conocimos", "Primer viaje", "La pedida", "Hoy"]
+    "text": "Nos conocimos hace mas de 10 años estudiando on Cartagena. Todo empezo en la oficina de estudiantes internacionales de la universidad. Nos sentamos al lado y nuestra historia empezó con unas sonrisas y una invitación a por un cafe (quizas por eso nos gusta tanto el cafe ahora). El 22, celebramos esta historia juntos con las personas mas importantes que nos han acompañado a lo largo de ella (de las cuales haces parte).",
+    "captions": ["Primiera cita", "Jovenes en Paris", "A distancia un tiempo", "En la gran muralla: un sueño", "Aventura en el campo chino"]
   },
   "program": { "title": "Programa", "tz": "", "items": { "welcome": "Bienvenida", "ceremony": "Ceremonia", "cocktail": "Cóctel", "lunch": "Comida", "party": "Fiesta" } },
   "venue": {

@@ -53,7 +53,21 @@ a { color: var(--violet); }
 }
 
 /* Hero */
-.hero { position: relative; overflow: hidden; min-height: 100svh; display: grid; place-items: center; text-align: center; padding: 6rem 1.25rem 3rem; background: radial-gradient(circle at 50% 30%, #4a1f55, var(--ink) 70%); color: var(--paper); }
+.hero { 
+  position: relative; 
+  overflow: hidden; 
+  min-height: 100svh; 
+  display: grid; 
+  place-items: center; 
+  text-align: center; 
+  padding: 6rem 1.25rem 3rem; 
+  color: var(--paper); 
+  background:
+    linear-gradient(rgba(42, 18, 48, .55), rgba(42, 18, 48, .78)),
+    url('/photos/santorini.webp') center / cover no-repeat;
+  background-color: var(--ink);   /* shown while the photo loads */
+}
+
 .hero .photo { width: min(70vw, 18rem); aspect-ratio: 1; border-radius: 50%; object-fit: cover; border: 6px solid var(--saffron); background: var(--violet); margin: 0 auto 1.5rem; display: block; }
 .hero h1 { font-size: clamp(2.75rem, 11vw, 6rem); font-weight: 700; letter-spacing: -.02em; }
 .hero h1 .amp { color: var(--saffron); font-style: italic; font-weight: 400; }

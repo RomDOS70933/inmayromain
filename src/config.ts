@@ -24,7 +24,7 @@ export const site = {
     { time: '15:30', icon: '🍽️', key: 'lunch' },
     { time: '20:00', icon: '💃', key: 'party' },
   ],
-  photos: ['story-1.jpg', 'story-2.jpg', 'story-3.jpg', 'story-4.jpg'], // dans public/photos/
+  photos: ['first-photo.webp', 'young-in-paris.webp', 'selfie-in-nice.webp', 'chinese-great-wall.webp', 'scooter-china.webp'], // dans public/photos/
   lodging: [
     { name: 'Hôtel / Hotel 1', distance: '5 min', price: '€€', url: '#' },
     { name: 'Casa rural 2', distance: '10 min', price: '€€', url: '#' },
