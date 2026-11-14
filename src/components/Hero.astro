@@ -1,10 +1,15 @@
 ---
+import { asset } from '../utils';
 import { getT, type Lang } from '../i18n';
 import { site } from '../config';
 const { lang } = Astro.props as { lang: Lang };
 const t = getT(lang).hero;
 ---
-<section class="hero" id="top">
+<section 
+  class="hero"
+  id="top"
+  style={`--hero-mobile:url(${asset('photos/santorini-mobile.webp')});--hero-desktop:url(${asset('photos/santorini.webp')})`}
+>
 
   <div style="position:relative">
     <h1>{site.names[0]} <span class="amp">&</span> {site.names[1]}</h1>

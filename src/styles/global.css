@@ -78,7 +78,7 @@ a { color: var(--violet); }
   color: var(--paper); 
   background:
     linear-gradient(rgba(42, 18, 48, .55), rgba(42, 18, 48, .78)),
-    url('/photos/santorini.webp') center / cover no-repeat;
+    var(--hero-desktop) center / cover no-repeat;
   background-color: var(--ink);   /* shown while the photo loads */
 }
 
