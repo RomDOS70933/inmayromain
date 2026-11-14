@@ -1,8 +1,6 @@
 import { defineConfig } from 'astro/config';
 
-// https://astro.build/config
 export default defineConfig({
-    site: 'https://RomDOS70933.github.io',
-    base: '/inmayromain',
-    output: 'static',
+  site: 'https://inmaromain.com',
+  output: 'static',
 });
