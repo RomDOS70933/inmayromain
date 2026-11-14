@@ -1,7 +1,8 @@
 import { defineConfig } from 'astro/config';
 
-// ⚠️ À adapter : votre domaine (ou https://<user>.github.io + base: '/<repo>' sans domaine perso)
+// https://astro.build/config
 export default defineConfig({
-  site: 'https://prenom-et-prenom.com',
-  output: 'static',
+    site: 'https://RomDOS70933.github.io',
+    base: '/inmayromain',
+    output: 'static',
 });
