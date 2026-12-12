@@ -4,8 +4,8 @@
   "hero": { "tagline": "Nos casamos y queremos que estéis con nosotros en la fiesta.", "rsvp": "Confirmar asistencia", "program": "Ver el programa", "days": "días", "hours": "horas", "min": "minutos", "today": "¡Es hoy!" },
   "story": {
     "title": "Nuestra historia",
-    "text": "Nos conocimos hace mas de 10 años estudiando on Cartagena. Todo empezo en la oficina de estudiantes internacionales de la universidad. Nos sentamos al lado y nuestra historia empezó con unas sonrisas y una invitación a por un cafe (quizas por eso nos gusta tanto el cafe ahora). El 22, celebramos esta historia juntos con las personas mas importantes que nos han acompañado a lo largo de ella (de las cuales haces parte).",
-    "captions": ["Primiera cita", "Jovenes en Paris", "A distancia un tiempo", "En la gran muralla: un sueño", "Aventura en el campo chino"]
+    "text": "¡El gran día está a punto de llegar! Todo empezó hace más de 10 años en Cartagena. Romain estaba haciendo un semestre de Erasmus e Inma asistía a sus clases en la universidad. Con una invitación de «¿Tomamos un café juntos?» comenzó nuestra historia (quizá por eso nos gusta tanto el café hoy en día). El 22 de mayo celebramos nuestra historia contigo y con todas las personas que más nos importan.",
+    "captions": ["Primiera cita", "Jovenes en Paris", "A distancia un tiempo", "En la gran muralla: un sueño !", "Aventura en el campo chino"]
   },
   "program": { "title": "Programa", "tz": "", "items": { "welcome": "Bienvenida", "ceremony": "Ceremonia", "cocktail": "Cóctel", "lunch": "Comida", "party": "Fiesta" } },
   "venue": {

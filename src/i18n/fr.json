@@ -4,8 +4,8 @@
   "hero": { "tagline": "On se marie, et on veut que vous soyez là pour la fête.", "rsvp": "Confirmer ma présence", "program": "Voir le programme", "days": "jours", "hours": "heures", "min": "minutes", "today": "C'est aujourd'hui !" },
   "story": {
     "title": "Notre histoire",
-    "text": "Racontez ici en 3 à 5 phrases comment tout a commencé : où vous vous êtes rencontrés, ce qui vous a fait rire, pourquoi l'Espagne.",
-    "captions": ["Notre rencontre", "Premier voyage", "La demande", "Aujourd'hui"]
+    "text": "Le grand jour va arriver ! Tout a commencé il y plus de 10 ans, à Carthagène. Romain réalisait un semestre d’étude en Erasmus, Inma suivait ses cours à l’université. C’est avec une invitation «On va prendre un café ensemble ?» que notre histoire commença (C’est peut-être pour ça qu’on aime tant le café aujourd’hui). Le 22 mai, nous célébrons notre histoire avec toi et toutes les personnes qui comptent les plus pour nous.",
+    "captions": ["Premier rendez-vous", "Jeunes à Paris", "À distance un moment", "Sur la grande muraille: un rêve !", "Aventure dans la campagne chinoise"]
   },
   "program": { "title": "Programme", "tz": "", "items": { "welcome": "Accueil", "ceremony": "Cérémonie", "cocktail": "Cocktail", "lunch": "Repas", "party": "Soirée" } },
   "venue": {
