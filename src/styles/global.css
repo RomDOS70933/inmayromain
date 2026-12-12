@@ -174,28 +174,31 @@ a:hover { color: var(--red-ink); }
 
 /* Programme */
 .timeline {
-  --tw: 4.5rem; --gap: 2.5rem;
-  list-style: none; padding: 0; margin: 1rem auto 0; max-width: 26rem; position: relative;
+  --gap: 3rem;   /* espace entre la ligne centrale et le texte */
+  list-style: none; padding: 0; margin: 1rem auto 0; max-width: 36rem; position: relative;
 }
+/* La ligne verticale, au centre */
 .timeline::before {
-  content: ''; position: absolute; top: 1.5rem; bottom: 1.5rem;
-  left: calc(var(--tw) + var(--gap) / 2); width: 1px; background: var(--line);
+  content: ''; position: absolute; top: 1.75rem; bottom: 1.75rem; left: 50%;
+  width: 1px; background: var(--line); transform: translateX(-50%);
 }
-.timeline li {
-  display: grid; grid-template-columns: var(--tw) 1fr; column-gap: var(--gap);
-  align-items: center; position: relative; padding: 1rem 0;
-}
+/* Deux colonnes : les étapes alternent à gauche et à droite */
+.timeline li { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--gap); position: relative; padding: 1rem 0; }
+.timeline li:nth-child(odd) .entry { grid-column: 1; text-align: right; }
+.timeline li:nth-child(even) .entry { grid-column: 2; text-align: left; }
+/* Le point, sur la ligne, à hauteur de l'heure */
 .timeline li::before {
-  content: ''; position: absolute; top: 50%; left: calc(var(--tw) + var(--gap) / 2);
+  content: ''; position: absolute; top: 1.75rem; left: 50%;
   width: .8rem; height: .8rem; transform: translate(-50%, -50%); border-radius: 50%;
-  background: var(--dot, var(--pink)); box-shadow: 0 0 0 4px var(--sunny);
+  background: var(--dot, var(--ink)); box-shadow: 0 0 0 4px var(--sunny);
 }
 .timeline li:nth-child(5n+2) { --dot: var(--ink); }
 .timeline li:nth-child(5n+3) { --dot: var(--ink) }
 .timeline li:nth-child(5n+4) { --dot: var(--ink) }
 .timeline li:nth-child(5n+5) { --dot: var(--ink) }
-.timeline time { text-align: right; font: 600 1.5rem/1 var(--serif); font-variant-numeric: lining-nums; }
-.timeline .label { font-size: 1.1em; }
+.timeline time { display: block; font: 600 1.5rem/1 var(--serif); font-variant-numeric: lining-nums; margin-bottom: .35rem; }
+.timeline .label { display: block; font-size: 1.1em; }
+@media (max-width: 30rem) { .timeline { --gap: 2rem; } }
 .note { text-align: center; font-size: .9em; color: var(--muted); margin-top: 2rem; }
 
 /* Cartes */

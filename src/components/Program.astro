@@ -9,7 +9,12 @@ const t = getT(lang).program;
     <h2>{t.title}</h2>
     <ol class="timeline">
       {site.timeline.map((s) => (
-        <li><time>{s.time}</time><span class="label">{s.icon} {t.items[s.key as keyof typeof t.items]}</span></li>
+        <li>
+          <div class="entry">
+            <time>{s.time}</time>
+            <span class="label">{s.icon} {t.items[s.key as keyof typeof t.items]}</span>
+          </div>
+        </li>
       ))}
     </ol>
     {t.tz && <p class="note">{t.tz}</p>}
