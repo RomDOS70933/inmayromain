@@ -8,8 +8,7 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@fontsource/crimson-text": "^5.3.0",
-    "@fontsource/poppins": "^5.3.0",
+    "@fontsource/poppins": "^5.3.1",
     "astro": "^5.0.0"
   }
 }

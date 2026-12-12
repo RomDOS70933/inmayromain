@@ -1,12 +1,13 @@
 ---
 import { getT, languages, type Lang } from '../i18n';
+import { site } from '../config';
 const { lang } = Astro.props as { lang: Lang };
 const t = getT(lang).nav;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const links = ['story', 'program', 'venue', 'lodging', 'info'] as const;
 ---
 <header class="header">
-  <a href="#top"><strong>♥</strong></a>
+  <a href="#top" class="logo">{site.names[0][0]}<span class="amp">&</span>{site.names[1][0]}</a>
   <nav id="nav" aria-label="Menu">
     {links.map((k) => <a href={`#${k}`}>{t[k]}</a>)}
     <a href="#rsvp" class="cta">{t.rsvp}</a>

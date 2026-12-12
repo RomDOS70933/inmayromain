@@ -1,5 +1,9 @@
 ---
 import { getT, type Lang } from '../i18n';
+import { site } from '../config';
 const { lang } = Astro.props as { lang: Lang };
 ---
-<footer class="footer"><p>{getT(lang).footer}</p></footer>
+<footer class="footer">
+  <p class="signature">{site.names[0]} <span class="amp">&</span> {site.names[1]}</p>
+  <p>{getT(lang).footer}</p>
+</footer>

@@ -5,20 +5,22 @@ import { site } from '../config';
 const { lang } = Astro.props as { lang: Lang };
 const t = getT(lang).hero;
 ---
-<section 
-  class="hero"
-  id="top"
-  style={`--hero-mobile:url(${asset('photos/santorini-mobile.webp')});--hero-desktop:url(${asset('photos/santorini.webp')})`}
->
-
-  <div style="position:relative">
+<section class="hero" id="top">
+  <div class="hero-text">
+    <p class="eyebrow">{site.dateLabel[lang]}</p>
     <h1>{site.names[0]} <span class="amp">&</span> {site.names[1]}</h1>
-    <p class="meta">{site.dateLabel[lang]}</p>
     <p class="meta">{site.venue.name} · {site.venue.city}</p>
     <p class="tagline">{t.tagline}</p>
     <div class="actions">
       <a class="btn" href="#rsvp">{t.rsvp}</a>
       <a class="btn ghost" href="#program">{t.program}</a>
     </div>
+  </div>
+
+  <div class="hero-photo">
+    <picture>
+      <source media="(max-width: 48rem)" srcset={asset('photos/santorini-mobile.webp')} />
+      <img src={asset('photos/santorini.webp')} alt="" />
+    </picture>
   </div>
 </section>
